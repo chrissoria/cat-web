@@ -145,8 +145,8 @@ def classify(
     if web_context:
         description = f"{web_context}\n{description}".strip() if description else web_context
 
+    # add_other passes through kwargs: the default is cat-stack's.
     # Remove keys we set explicitly to avoid "multiple values" if caller also passes them
-    kwargs.pop("add_other", None)
     kwargs.pop("check_verbosity", None)
 
     result = catstack.classify(
@@ -154,7 +154,6 @@ def classify(
         categories=categories,
         api_key=api_key,
         description=description,
-        add_other=False,
         check_verbosity=False,
         filename=None if _url_originals else filename,
         save_directory=None if _url_originals else save_directory,

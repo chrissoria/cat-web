@@ -5,6 +5,15 @@ All notable changes to cat-web will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- **`classify()` follows cat-stack's `add_other` default**, which offers the
+  model an "Other" category when the list has no catch-all and returns its column
+  only with `add_other=True`. It used to be forced off, and a value you passed was ignored.
+  `add_other=False` leaves it out of the prompt.
+- The `cat-stack` dependency floor is raised to `>=2.9.0`.
+
 ## [0.3.0] - 2026-08-04
 
 ### Added
