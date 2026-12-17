@@ -2,7 +2,7 @@
 
 LLM-powered classification, extraction, and summarization for web content.
 
-Part of the [CatLLM ecosystem](https://github.com/chrissoria/cat-llm). Thin wrapper around [cat-stack](https://github.com/chrissoria/cat-stack) that adds URL fetching and web-specific context injection.
+Part of the [CatLLM](https://catllm.com) ecosystem. Thin wrapper around [cat-stack](https://github.com/chrissoria/cat-stack) that adds URL fetching and web-specific context injection.
 
 ## Installation
 

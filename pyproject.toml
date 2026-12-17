@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "cat-web"
 dynamic = ["version"]
-description = "LLM-powered classification and extraction for web content"
+description = "Classify, extract from, and summarize web pages with LLMs, starting from URLs or text"
 readme = "README.md"
 requires-python = ">=3.8"
 license = "GPL-3.0-or-later"
@@ -39,6 +39,7 @@ agent = ["cat-stack[agent]"]
 codex-agent = ["cat-stack[codex-agent]"]
 
 [project.urls]
+Homepage = "https://catllm.com"
 Documentation = "https://github.com/chrissoria/cat-web#readme"
 Issues = "https://github.com/chrissoria/cat-web/issues"
 Source = "https://github.com/chrissoria/cat-web"
