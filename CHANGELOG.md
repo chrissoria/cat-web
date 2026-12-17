@@ -8,9 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
-- **`classify()` follows cat-stack's `add_other` default**, which adds an "Other"
-  category as the last output column when the list has no catch-all. It used to be forced off, and a value you passed was ignored.
-  Pass `add_other=False` to keep only your own categories.
+- **`classify()` follows cat-stack's `add_other` default**, which offers the
+  model an "Other" category when the list has no catch-all and returns its column
+  only with `add_other=True`. It used to be forced off, and a value you passed was ignored.
+  `add_other=False` leaves it out of the prompt.
 - The `cat-stack` dependency floor is raised to `>=2.9.0`.
 
 ## [0.3.0] - 2026-08-04
