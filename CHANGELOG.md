@@ -7,12 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-16
+
 ### Changed
 - **`classify()` follows cat-stack's `add_other` default**, which offers the
   model an "Other" category when the list has no catch-all and returns its column
   only with `add_other=True`. It used to be forced off, and a value you passed was ignored.
   `add_other=False` leaves it out of the prompt.
 - The `cat-stack` dependency floor is raised to `>=2.9.0`.
+- Package description and links updated; the homepage is now catllm.com.
 
 ## [0.3.0] - 2026-08-04
 
